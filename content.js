@@ -3446,7 +3446,7 @@ window.C = {
  "words": {
   "title": "My after-hours *Poems and podcast*",
   "intro": "I write poetry in Vietnamese as Nhíp, and read essays aloud on a podcast called *Văn Vở*. It is where my ear for words comes from.",
-  "button": "Read all 29 pieces",
+  "button": "Read all the pieces",
   "podcast": "https://open.spotify.com/embed/show/4KDlxUmkOyIPWldrjIhWbu?theme=0",
   "poems": [
    {
