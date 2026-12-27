@@ -854,230 +854,126 @@ window.C = {
   "intro": "Real plans, each kept apart. Pages are blurred to protect the brands; creative direction stays clear. What matters is the decision each one had to carry.",
   "walls": [
    {
-    "name": "The brand budget, from ceiling to last line",
-    "cap": "Budget",
-    "when": "2026 to 2027",
-    "text": "I plan, allocate and answer for CoBa’s Daughter’s brand budget in the US. From January to September the team used 94% of what was approved. Before Q4 I cut the plan by more than a quarter and kept the money on what was proving itself.",
-    "pics": [],
+    "name": "What she needs, in her own words",
+    "cap": "Market & customer insight",
+    "when": "October 2026",
+    "text": "A survey, a product test in Austin and four long interviews, built one on top of the other. Out came the need states, the reasons to buy, and one problem for each product to solve.",
+    "pics": [
+     "assets/plan/b/study_1.webp",
+     "assets/plan/b/study_2.webp",
+     "assets/plan/b/study_3.webp",
+     "assets/plan/b/study_4.webp",
+     "assets/plan/b/study_5.webp",
+     "assets/plan/b/study_6.webp"
+    ],
     "logos": [
      "assets/logo/coba-white.webp"
     ],
     "films": [],
-    "ledger": {
-     "title": "Approved against spent, 2026",
-     "months": [
-      "Jan",
-      "Feb",
-      "Mar",
-      "Apr",
-      "May",
-      "Jun",
-      "Jul",
-      "Aug",
-      "Sep",
-      "Oct",
-      "Nov",
-      "Dec"
-     ],
-     "approved": [
-      25,
-      35,
-      60,
-      50,
-      95,
-      55,
-      100,
-      50,
-      60,
-      55,
-      55,
-      55
-     ],
-     "spent": [
-      5,
-      20,
-      85,
-      50,
-      85,
-      75,
-      70,
-      60,
-      60,
-      40,
-      40,
-      20
-     ],
-     "rows": [
-      [
-       "Creators and affiliates",
-       2,
-       2,
-       5,
-       3,
-       4,
-       2,
-       3,
-       1,
-       2,
-       2,
-       3,
-       2
-      ],
-      [
-       "Events in the US",
-       0,
-       0,
-       0,
-       1,
-       3,
-       4,
-       0,
-       1,
-       1,
-       0,
-       0,
-       0
-      ],
-      [
-       "Equestrian seeding",
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       2,
-       2,
-       2,
-       2,
-       0,
-       0
-      ],
-      [
-       "PR",
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       2,
-       2,
-       2,
-       2,
-       0
-      ],
-      [
-       "Product seeding",
-       0,
-       0,
-       2,
-       1,
-       2,
-       2,
-       1,
-       1,
-       1,
-       0,
-       0,
-       0
-      ],
-      [
-       "Product for creators",
-       1,
-       1,
-       1,
-       1,
-       1,
-       1,
-       1,
-       2,
-       1,
-       1,
-       1,
-       1
-      ],
-      [
-       "Freelancers and studio",
-       1,
-       1,
-       1,
-       1,
-       1,
-       1,
-       1,
-       1,
-       1,
-       1,
-       1,
-       1
-      ],
-      [
-       "Community tools",
-       0,
-       0,
-       0,
-       1,
-       1,
-       1,
-       1,
-       1,
-       1,
-       0,
-       0,
-       0
-      ]
-     ],
-     "note": "Bars and dots show relative size only. Figures are withheld. November and December are projected.",
-     "moves": [
-      {
-       "at": "Mar",
-       "text": "Asked for extra funding to build up to Mother’s Day."
-      },
-      {
-       "at": "Jun",
-       "text": "Asked again for the US gatherings and the refill launch."
-      },
-      {
-       "at": "Oct",
-       "text": "Trimmed the plan: moved equestrian seeding to Q1 and stopped two tools that had not earned their place."
-      }
-     ]
-    },
-    "steps": [
-     {
-      "name": "Set the ceiling",
-      "text": "Start from the revenue goal, agree a limit for brand and for performance, then phase it by month around launches.",
-      "pics": [
-       "assets/plan/bud_set1.webp",
-       "assets/plan/bud_set2.webp"
-      ]
-     },
-     {
-      "name": "Give every block a job",
-      "text": "Awareness, endorsement, assets or repeat. Money is released by quarter, and committed spend stays apart from spend that waits for results.",
-      "pics": [
-       "assets/plan/bud_all1.webp",
-       "assets/plan/bud_all2.webp"
-      ]
-     },
-     {
-      "name": "Track it line by line",
-      "text": "Approved, actual and projected in one ledger, across two currencies and two ways of paying.",
-      "pics": [
-       "assets/plan/bud_led1.webp",
-       "assets/plan/bud_qtr.webp"
-      ]
-     },
-     {
-      "name": "Move the money",
-      "text": "At year end, every block gets a verdict against what it brought back: invest, keep, fix or cut. That verdict writes the next budget.",
-      "pics": [
-       "assets/plan/bud_ver.webp",
-       "assets/plan/bud_mov.webp"
-      ]
-     }
+    "on": true
+   },
+   {
+    "name": "2027 Brand Marketing Plan",
+    "cap": "Planning",
+    "when": "full year 2027",
+    "text": "The whole year in one line of thought: what 2026 proved, who we serve, the space we can own, then four quarters with a role, a message and a calendar each.",
+    "pics": [
+     "assets/plan/b/master_1.webp",
+     "assets/plan/b/master_2.webp",
+     "assets/plan/b/master_3.webp",
+     "assets/plan/b/master_4.webp",
+     "assets/plan/b/master_5.webp",
+     "assets/plan/b/master_6.webp"
+    ],
+    "logos": [
+     "assets/logo/coba-white.webp"
+    ],
+    "films": [],
+    "on": true
+   },
+   {
+    "name": "2026 Annual Report",
+    "cap": "Reporting",
+    "when": "in progress",
+    "text": "The year on one page of logic: business, marketing efficiency, brand, customers, then the plan that follows. Figures and charts are blurred on purpose.",
+    "pics": [
+     "assets/plan/b/annual_1.webp",
+     "assets/plan/b/annual_2.webp",
+     "assets/plan/b/annual_3.webp",
+     "assets/plan/b/annual_4.webp",
+     "assets/plan/b/annual_5.webp",
+     "assets/plan/b/annual_6.webp"
+    ],
+    "logos": [
+     "assets/logo/coba-white.webp"
+    ],
+    "films": [],
+    "on": true
+   },
+   {
+    "name": "Given With Both Hands",
+    "cap": "Creative direction",
+    "when": "Q4 2026",
+    "text": "The gesture directs the frame. Two hands around the gift, a handwoven vessel as the hero, deep shadow and raw wood, and never more than three colours in a layout.",
+    "pics": [
+     "assets/cd/hands_1.webp"
+    ],
+    "shots": [
+     "assets/cd/hands_s1.webp",
+     "assets/cd/hands_s2.webp",
+     "assets/cd/hands_s3.webp",
+     "assets/cd/hands_s4.webp"
+    ],
+    "logos": [
+     "assets/logo/coba-white.webp"
+    ],
+    "films": []
+   },
+   {
+    "name": "Grounding & Graceful, Austin and San Francisco",
+    "cap": "Brand activation",
+    "when": "May and June 2026",
+    "text": "Turned a brand world into two live evenings and planned them from Vietnam: concept, guest profile, zones, run of show, host script, merchandise and a minute-by-minute bible for every person on site.",
+    "pics": [
+     "assets/plan/b/act_1.webp",
+     "assets/plan/b/act_2.webp",
+     "assets/plan/b/act_3.webp",
+     "assets/plan/b/act_4.webp",
+     "assets/plan/b/act_5.webp",
+     "assets/plan/b/act_6.webp"
+    ],
+    "logos": [
+     "assets/logo/coba-white.webp"
+    ],
+    "films": [],
+    "shots": [
+     "assets/plan/r7/act_s1.webp",
+     "assets/plan/r7/act_s2.webp",
+     "assets/plan/r7/act_s3.webp",
+     "assets/plan/r7/act_s4.webp"
+    ]
+   },
+   {
+    "name": "Endless Summer, our first refills",
+    "cap": "Innovation & Product launch",
+    "when": "Q3 2026",
+    "text": "Worked on the packaging process as the brand team’s voice and led the creative communication: the insight, the name, the product story and how a pouch should look in motion.",
+    "pics": [
+     "assets/plan/b/refill_1.webp",
+     "assets/plan/b/refill_2.webp",
+     "assets/plan/b/refill_3.webp",
+     "assets/plan/b/refillp_1.webp",
+     "assets/plan/b/refillp_2.webp"
+    ],
+    "logos": [
+     "assets/logo/coba-white.webp"
+    ],
+    "films": [],
+    "shots": [
+     "assets/plan/r7/refill_s1.webp",
+     "assets/plan/r7/refill_s2.webp",
+     "assets/plan/r7/refill_s3.webp",
+     "assets/plan/r7/refill_s4.webp"
     ]
    },
    {
@@ -1086,48 +982,99 @@ window.C = {
     "when": "2025 to 2026",
     "text": "Defined the competitive frame, the audience tension and the position, then turned them into a creator tier model and a messaging house the whole team could brief from.",
     "pics": [
-     "assets/plan/brand_1.webp",
-     "assets/plan/brand_2.webp",
-     "assets/plan/brand_3.webp",
-     "assets/plan/brand_4.webp",
-     "assets/plan/brand_5.webp",
-     "assets/plan/brand_6.webp"
+     "assets/plan/b/brand_1.webp",
+     "assets/plan/b/brand_2.webp",
+     "assets/plan/b/brand_3.webp",
+     "assets/plan/b/brand_4.webp",
+     "assets/plan/b/brand_5.webp",
+     "assets/plan/b/brand_6.webp"
     ],
     "logos": [
      "assets/logo/coba-white.webp"
     ],
-    "films": []
+    "films": [],
+    "on": true
    },
    {
-    "name": "Given With Both Hands",
-    "cap": "Campaign planning",
-    "when": "Q4 2026",
-    "text": "Translated a Vietnamese gesture into a gifting platform: four content pillars mapped to jobs to be done, three buyer segments, and one key message that extends down the funnel without being rewritten.",
+    "name": "Annual brand budget",
+    "cap": "Budget",
+    "when": "2026 to 2027",
+    "text": "Set the ceiling from the revenue goal, released it by quarter, and moved money when something stopped earning its place. From January to September the team used 94% of what was approved.",
     "pics": [
-     "assets/plan/hands_1.webp",
-     "assets/plan/hands_2.webp",
-     "assets/plan/hands_3.webp",
-     "assets/plan/hands_4.webp",
-     "assets/plan/hands_5.webp",
-     "assets/plan/hands_6.webp"
+     "assets/plan/b/budget_1.webp",
+     "assets/plan/b/budget_2.webp",
+     "assets/plan/b/budget_3.webp",
+     "assets/plan/b/budget_4.webp",
+     "assets/plan/b/budget_5.webp",
+     "assets/plan/b/budget_6.webp"
     ],
     "logos": [
      "assets/logo/coba-white.webp"
     ],
-    "films": []
+    "films": [],
+    "on": true
    },
    {
-    "name": "Endless Summer refill launch",
-    "cap": "Campaign planning",
+    "name": "Who actually buys",
+    "cap": "Market & customer insight",
+    "when": "2025 to 2026",
+    "text": "Matched orders to home value, job and first touchpoint to see the real buyer behind the brief. It gave us five customer groups and showed where horse country already buys more than its share.",
+    "pics": [
+     "assets/plan/b/who_1.webp",
+     "assets/plan/b/who_2.webp",
+     "assets/plan/b/who_3.webp",
+     "assets/plan/b/who_4.webp",
+     "assets/plan/b/who_5.webp",
+     "assets/plan/b/who_6.webp"
+    ],
+    "logos": [
+     "assets/logo/coba-white.webp"
+    ],
+    "films": [],
+    "on": true
+   },
+   {
+    "name": "Endless Summer",
+    "cap": "Creative direction",
     "when": "Q3 2026",
-    "text": "Planned a zero-to-one format launch: phased demand from waitlist to pre-order to sell-in, reasons to believe, and three ownable product moments that made a pouch recognisable on camera.",
+    "text": "Four things only we could own on camera: the toile, the pouch being squeezed, the zig-zag of coffee scrub, the wobble of aloe. Each came with rules for how to shoot it.",
     "pics": [
-     "assets/plan/summer_1.webp",
-     "assets/plan/summer_2.webp",
-     "assets/plan/summer_3.webp",
-     "assets/plan/summer_4.webp",
-     "assets/plan/summer_5.webp",
-     "assets/plan/summer_6.webp"
+     "assets/cd/summer_1.webp",
+     "assets/cd/summer_2.webp",
+     "assets/cd/summer_3.webp",
+     "assets/cd/summer_4.webp",
+     "assets/cd/summer_5.webp",
+     "assets/cd/summer_6.webp"
+    ],
+    "shots": [
+     "assets/cd/summer_s1.webp",
+     "assets/cd/summer_s2.webp",
+     "assets/cd/summer_s3.webp",
+     "assets/cd/summer_s4.webp"
+    ],
+    "logos": [
+     "assets/logo/coba-white.webp"
+    ],
+    "films": []
+   },
+   {
+    "name": "Grounding & Graceful",
+    "cap": "Creative direction",
+    "when": "Q2 2026",
+    "text": "One idea, staged twice. In Austin, care for the mind came first, on the grass under the oaks. In San Francisco the lights went down, and rain on banana leaves took the guests to Vietnam.",
+    "pics": [
+     "assets/plan/r7/cdirl_1.webp",
+     "assets/plan/r7/cdirl_2.webp",
+     "assets/plan/r7/cdirl_3.webp",
+     "assets/plan/r7/cdirl_4.webp",
+     "assets/plan/r7/cdirl_5.webp",
+     "assets/plan/r7/cdirl_6.webp"
+    ],
+    "shots": [
+     "assets/cd/irl_s1.webp",
+     "assets/cd/irl_s2.webp",
+     "assets/cd/irl_s3.webp",
+     "assets/cd/irl_s4.webp"
     ],
     "logos": [
      "assets/logo/coba-white.webp"
@@ -1136,16 +1083,18 @@ window.C = {
    },
    {
     "name": "Mother’s Day",
-    "cap": "Campaign planning",
+    "cap": "Creative direction",
     "when": "Q2 2026",
-    "text": "Reframed a crowded gifting moment around the brand name itself, with an objection-led value proposition and a full visual world for the art team to shoot.",
+    "text": "The first line of the brief: we do not shoot Mother’s Day. Warm daylight, hands, surfaces, rattan and linen. Vietnamese, without costumes or landmarks.",
     "pics": [
-     "assets/plan/mother_1.webp",
-     "assets/plan/mother_2.webp",
-     "assets/plan/mother_3.webp",
-     "assets/plan/mother_4.webp",
-     "assets/plan/mother_5.webp",
-     "assets/plan/mother_6.webp"
+     "assets/cd/mother_1.webp",
+     "assets/cd/mother_2.webp"
+    ],
+    "shots": [
+     "assets/cd/mother_s1.webp",
+     "assets/cd/mother_s2.webp",
+     "assets/cd/mother_s3.webp",
+     "assets/cd/mother_s4.webp"
     ],
     "logos": [
      "assets/logo/coba-white.webp"
@@ -1154,16 +1103,18 @@ window.C = {
    },
    {
     "name": "Year of the Horse",
-    "cap": "Campaign planning",
+    "cap": "Creative direction",
     "when": "Q1 2026",
-    "text": "Used one cultural symbol to open the year and a new audience. Phased from mental entry point to conversion, with an objective, angle and deliverable for every channel.",
+    "text": "The horse as dignity and steady momentum, never speed. Amber light, dark ground and coffee earth carried the lunar year.",
     "pics": [
-     "assets/plan/horse_1.webp",
-     "assets/plan/horse_2.webp",
-     "assets/plan/horse_3.webp",
-     "assets/plan/horse_4.webp",
-     "assets/plan/horse_5.webp",
-     "assets/plan/horse_6.webp"
+     "assets/cd/horse_1.webp",
+     "assets/cd/horse_2.webp"
+    ],
+    "shots": [
+     "assets/cd/horse_s1.webp",
+     "assets/cd/horse_s2.webp",
+     "assets/cd/horse_s3.webp",
+     "assets/cd/horse_s4.webp"
     ],
     "logos": [
      "assets/logo/coba-white.webp"
@@ -1171,36 +1122,18 @@ window.C = {
     "films": []
    },
    {
-    "name": "Business reports",
-    "cap": "Reporting",
-    "when": "monthly and quarterly",
-    "text": "One reading across brand, creators, paid, CRM and sales. I separate promotion-led peaks from brand-led ones, price reach by source, then move budget and channel roles for the next period.",
+    "name": "Trick or Cheat?",
+    "cap": "Creative direction",
+    "when": "October 2025",
+    "text": "An LED mask already looks like a costume, so we let it be one. Red light, dark rooms, and jokes only this product could tell.",
     "pics": [
-     "assets/plan/q3_1.webp",
-     "assets/plan/q3_4.webp",
-     "assets/plan/q2_2.webp",
-     "assets/plan/halioq4_1.webp",
-     "assets/plan/halioq4_4.webp",
-     "assets/plan/q1_2.webp"
+     "assets/cd/halioween_1.webp"
     ],
-    "logos": [
-     "assets/logo/coba-white.webp",
-     "assets/logo/halio-white.webp"
-    ],
-    "films": []
-   },
-   {
-    "name": "Halio Q1 communication plan",
-    "cap": "Strategy",
-    "when": "Q1 2026",
-    "text": "Turned a seasonal cliché, the New Year resolution, into a product role. Included a channel growth model with levers, benchmarks and quarterly targets.",
-    "pics": [
-     "assets/plan/cheat_1.webp",
-     "assets/plan/cheat_2.webp",
-     "assets/plan/cheat_3.webp",
-     "assets/plan/cheat_4.webp",
-     "assets/plan/cheat_5.webp",
-     "assets/plan/cheat_6.webp"
+    "shots": [
+     "assets/cd/halioween_s1.webp",
+     "assets/cd/halioween_s2.webp",
+     "assets/cd/halioween_s3.webp",
+     "assets/cd/halioween_s4.webp"
     ],
     "logos": [
      "assets/logo/halio-white.webp"
@@ -1208,37 +1141,41 @@ window.C = {
     "films": []
    },
    {
-    "name": "Rec Rec brand audit and IMC",
-    "cap": "Strategy",
-    "when": "2024 to 2025",
-    "text": "Ran a 360° audit across category, consumer and brand personality, chose where a cricket snack should play, and split the job between winning minds and winning at the shelf.",
+    "name": "Steal the Deal",
+    "cap": "Creative direction",
+    "when": "November 2025",
+    "text": "Black Friday shot as a crime scene: mugshots, wanted posters, breaking news and a thief in an LED mask, in black, white and one red.",
     "pics": [
-     "assets/plan/tet_1.webp",
-     "assets/plan/tet_2.webp",
-     "assets/plan/tet_3.webp",
-     "assets/plan/tet_4.webp",
-     "assets/plan/tet_5.webp",
-     "assets/plan/tet_6.webp"
+     "assets/cd/steal_1.webp"
+    ],
+    "shots": [
+     "assets/cd/steal_s1.webp",
+     "assets/cd/steal_s2.webp",
+     "assets/cd/steal_s3.webp",
+     "assets/cd/steal_s4.webp"
     ],
     "logos": [
-     "assets/logo/rec-white.webp"
+     "assets/logo/halio-white.webp"
     ],
     "films": []
    },
    {
-    "name": "Cricket-protein Noodle",
-    "cap": "Innovation & Product launch",
-    "when": "2025",
-    "text": "Led category and customer research on instant noodles, found the occasion worth owning, and carried it into product narrative, pricing, packaging and launch communication.",
+    "name": "Cheat Once, Glow All Year",
+    "cap": "Creative direction",
+    "when": "December 2025 to January 2026",
+    "text": "New Year without the lecture. The tone was calm confidence, not motivation, and a single ticked box became the visual device.",
     "pics": [
-     "assets/plan/noodle_1.webp",
-     "assets/plan/noodle_2.webp",
-     "assets/plan/noodle_3.webp",
-     "assets/plan/noodle_4.webp",
-     "assets/plan/noodle_5.webp"
+     "assets/cd/cheat_1.webp",
+     "assets/cd/cheat_2.webp"
+    ],
+    "shots": [
+     "assets/cd/cheat_s1.webp",
+     "assets/cd/cheat_s2.webp",
+     "assets/cd/cheat_s3.webp",
+     "assets/cd/cheat_s4.webp"
     ],
     "logos": [
-     "assets/logo/rec-white.webp"
+     "assets/logo/halio-white.webp"
     ],
     "films": []
    },
@@ -1280,6 +1217,176 @@ window.C = {
       "cap": "Film 3"
      }
     ]
+   },
+   {
+    "name": "Given With Both Hands",
+    "cap": "Planning",
+    "when": "Q4 2026",
+    "text": "Translated a Vietnamese gesture into a gifting platform: four content pillars mapped to jobs to be done, three buyer segments, and one key message that extends down the funnel without being rewritten.",
+    "pics": [
+     "assets/plan/b/hands_1.webp",
+     "assets/plan/b/hands_2.webp",
+     "assets/plan/b/hands_3.webp",
+     "assets/plan/b/hands_4.webp",
+     "assets/plan/b/hands_5.webp",
+     "assets/plan/b/hands_6.webp"
+    ],
+    "logos": [
+     "assets/logo/coba-white.webp"
+    ],
+    "films": [],
+    "on": true
+   },
+   {
+    "name": "Endless Summer refill launch",
+    "cap": "Planning",
+    "when": "Q3 2026",
+    "text": "Planned a zero-to-one format launch: phased demand from waitlist to pre-order to sell-in, reasons to believe, and three ownable product moments that made a pouch recognisable on camera.",
+    "pics": [
+     "assets/plan/b/summer_1.webp",
+     "assets/plan/b/summer_2.webp",
+     "assets/plan/b/summer_3.webp",
+     "assets/plan/b/summer_4.webp",
+     "assets/plan/b/summer_5.webp",
+     "assets/plan/b/summer_6.webp"
+    ],
+    "logos": [
+     "assets/logo/coba-white.webp"
+    ],
+    "films": [],
+    "on": true
+   },
+   {
+    "name": "Mother’s Day",
+    "cap": "Planning",
+    "when": "Q2 2026",
+    "text": "Reframed a crowded gifting moment around the brand name itself, with an objection-led value proposition and a full visual world for the art team to shoot.",
+    "pics": [
+     "assets/plan/b/mother_1.webp",
+     "assets/plan/b/mother_2.webp",
+     "assets/plan/b/mother_3.webp",
+     "assets/plan/b/mother_4.webp",
+     "assets/plan/b/mother_5.webp",
+     "assets/plan/b/mother_6.webp"
+    ],
+    "logos": [
+     "assets/logo/coba-white.webp"
+    ],
+    "films": [],
+    "on": true
+   },
+   {
+    "name": "Year of the Horse",
+    "cap": "Planning",
+    "when": "Q1 2026",
+    "text": "Used one cultural symbol to open the year and a new audience. Phased from mental entry point to conversion, with an objective, angle and deliverable for every channel.",
+    "pics": [
+     "assets/plan/b/horse_1.webp",
+     "assets/plan/b/horse_2.webp",
+     "assets/plan/b/horse_3.webp",
+     "assets/plan/b/horse_4.webp"
+    ],
+    "logos": [
+     "assets/logo/coba-white.webp"
+    ],
+    "films": [],
+    "on": true
+   },
+   {
+    "name": "Halio Q1 communication plan",
+    "cap": "Planning",
+    "when": "Q1 2026",
+    "text": "Turned a seasonal cliché, the New Year resolution, into a product role. Included a channel growth model with levers, benchmarks and quarterly targets.",
+    "pics": [
+     "assets/plan/b/halio_1.webp",
+     "assets/plan/b/halio_2.webp",
+     "assets/plan/b/halio_3.webp",
+     "assets/plan/b/halio_4.webp",
+     "assets/plan/b/halio_5.webp",
+     "assets/plan/b/halio_6.webp"
+    ],
+    "logos": [
+     "assets/logo/halio-white.webp"
+    ],
+    "films": [],
+    "on": true
+   },
+   {
+    "name": "Cricket-protein Noodle",
+    "cap": "Innovation & Product launch",
+    "when": "2025",
+    "text": "Led category and customer research on instant noodles, found the occasion worth owning, and carried it into product narrative, pricing, packaging and launch communication.",
+    "pics": [
+     "assets/plan/b/noodle_1.webp",
+     "assets/plan/b/noodle_2.webp",
+     "assets/plan/b/noodle_3.webp",
+     "assets/plan/b/noodle_4.webp",
+     "assets/plan/b/noodle_5.webp",
+     "assets/plan/b/noodle_6.webp"
+    ],
+    "logos": [
+     "assets/logo/rec-white.webp"
+    ],
+    "films": [],
+    "on": true
+   },
+   {
+    "name": "Business reports",
+    "cap": "Reporting",
+    "when": "monthly and quarterly",
+    "text": "One reading across brand, creators, paid, CRM and sales. I separate promotion-led peaks from brand-led ones, price reach by source, then move budget and channel roles for the next period.",
+    "pics": [
+     "assets/plan/b/reports_1.webp",
+     "assets/plan/b/reports_2.webp",
+     "assets/plan/b/reports_3.webp",
+     "assets/plan/b/reports_4.webp",
+     "assets/plan/b/reports_5.webp",
+     "assets/plan/b/reports_6.webp"
+    ],
+    "logos": [
+     "assets/logo/coba-white.webp",
+     "assets/logo/halio-white.webp"
+    ],
+    "films": [],
+    "on": true
+   },
+   {
+    "name": "Instant noodles: category, rivals, consumers",
+    "cap": "Market & customer insight",
+    "when": "2025",
+    "text": "Mapped category drivers, competitors and open space, then interviewed young professionals and modern mothers to choose who a cricket-protein noodle should win first.",
+    "pics": [
+     "assets/plan/b/cat_1.webp",
+     "assets/plan/b/cat_2.webp",
+     "assets/plan/b/cat_3.webp",
+     "assets/plan/b/cat_4.webp",
+     "assets/plan/b/cat_5.webp",
+     "assets/plan/b/cat_6.webp"
+    ],
+    "logos": [
+     "assets/logo/rec-white.webp"
+    ],
+    "films": [],
+    "on": true
+   },
+   {
+    "name": "Rec Rec brand audit and IMC",
+    "cap": "Strategy",
+    "when": "2024 to 2025",
+    "text": "Ran a 360° audit across category, consumer and brand personality, chose where a cricket snack should play, and split the job between winning minds and winning at the shelf.",
+    "pics": [
+     "assets/plan/b/audit_1.webp",
+     "assets/plan/b/audit_2.webp",
+     "assets/plan/b/audit_3.webp",
+     "assets/plan/b/audit_4.webp",
+     "assets/plan/b/audit_5.webp",
+     "assets/plan/b/audit_6.webp"
+    ],
+    "logos": [
+     "assets/logo/rec-white.webp"
+    ],
+    "films": [],
+    "on": true
    }
   ],
   "order": [
