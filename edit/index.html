@@ -182,7 +182,16 @@ function list(a, path) {
 }
 /* a draft started on an older version: keep only what was really edited, on top of the new version */
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
-const merge = (old, mine, now) => { if (same(old, mine)) return now; if (same(old, now) || typeof mine !== 'object' || typeof now !== 'object' || !mine || !now || !old || Array.isArray(mine) !== Array.isArray(now)) return mine; if (Array.isArray(mine) && (mine.length !== old.length || now.length !== old.length)) return mine; const r = Array.isArray(now) ? [...now] : { ...now }; for (const k in now) if (k in mine) r[k] = merge(old[k], mine[k], now[k]); return r; };
+const NAME = x => x && typeof x === 'object' ? x.img || x.tab || (x.name && [x.cap, x.name].join('|')) || x.title || x.head || x.url || JSON.stringify(x) : JSON.stringify(x);
+const mergeList = (old, mine, now) => { // lists: follow each item by its name, so an old list never pushes out a newer one
+  const O = old.map(NAME), M = mine.map(NAME), N = now.map(NAME); if ([O, M, N].some(l => new Set(l).size !== l.length)) return null;
+  const r = N.map((n, i) => [n, now[i]]).filter(([n]) => M.includes(n) || !O.includes(n)).map(([n, x]) => [n, M.includes(n) && O.includes(n) ? merge(old[O.indexOf(n)], mine[M.indexOf(n)], x) : x]);
+  M.forEach((n, i) => { if (O.includes(n) || N.includes(n)) return; const at = i ? r.findIndex(x => x[0] === M[i - 1]) + 1 : 0; r.splice(at || (i ? r.length : 0), 0, [n, mine[i]]); });
+  const both = M.filter(n => O.includes(n)), was = O.filter(n => M.includes(n)); // moved by hand: keep that order
+  if (both.join('\n') !== was.join('\n')) { const slots = r.map((x, i) => M.includes(x[0]) ? i : -1).filter(i => i >= 0), sorted = slots.map(i => r[i]).sort((a, b) => M.indexOf(a[0]) - M.indexOf(b[0])); slots.forEach((i, k) => r[i] = sorted[k]); }
+  return r.map(x => x[1]);
+};
+const merge = (old, mine, now) => { if (same(old, mine)) return now; if (same(old, now) || typeof mine !== 'object' || typeof now !== 'object' || !mine || !now || !old || Array.isArray(mine) !== Array.isArray(now)) return mine; if (Array.isArray(mine)) return Array.isArray(old) ? mergeList(old, mine, now) || mine : mine; const r = { ...now }; for (const k in mine) if (k in now) r[k] = merge(old[k], mine[k], now[k]); else if (!(k in old)) r[k] = mine[k]; for (const k in old) if (!(k in mine) && same(old[k], now[k])) delete r[k]; return r; };
 const get = (o, p) => p.split('.').reduce((x, k) => x?.[k], o);
 function field(o, k, path) {
   const v = o[k], p = path + '.' + k, set = x => o[k] = x, wrap = el('div', { className: 'f' }); wrap.dataset.p = p;
@@ -262,6 +271,9 @@ $('#pub').onclick = async () => {
     const t = JSON.stringify(C, null, 1), used = Object.keys(files).filter(p => t.includes(JSON.stringify(p))), L = [{ path: 'content.js', b64: await b64(new Blob(['window.C = ' + t + ';\n'])) }];
     for (const p of used) L.push({ path: p, b64: await b64(files[p].blob) });
     if (used.length) { used.forEach(p => { if (files[p].ar) AR[p] = files[p].ar; }); L.push({ path: 'ratios.js', b64: await b64(new Blob(['window.AR=' + JSON.stringify(AR) + ';\n'])) }); }
+    const known = JSON.stringify(latest), ask = [...new Set(t.match(/assets\/[^"\s]+\.(?:webp|mp4|svg|jpe?g|png)/g) || [])].filter(p => !files[p] && !known.includes(p)), lost = [];
+    await Promise.all(ask.map(async p => { const r = await fetch('../' + p, { method: 'HEAD', cache: 'no-store' }).catch(() => null); if (r && r.status === 404) lost.push(p); }));
+    if (lost.length) throw Error(`bản này dùng ${lost.length} ảnh không còn trên web. Bấm Bỏ thay đổi để về bản đang đăng rồi sửa lại.`);
     await back.publish(L, 'Edit from the hub'); base = structuredClone(C); dirty = false; await store('draft'); $('#undo').disabled = true; live('window.C = ' + t + ';\n');
   } catch (e) { $('#pub').disabled = false; say('Chưa đăng được: ' + e.message); }
 };
@@ -273,7 +285,7 @@ $('#hist').onclick = async () => {
   catch (e) { dlg.replaceChildren(el('p', { textContent: 'Không tải được: ' + e.message }), el('button', { textContent: 'Đóng', onclick: () => dlg.close() })); }
 };
 $('#pv').onclick = () => { document.body.classList.toggle('pv'); fit(); };
-addEventListener('beforeunload', e => { if (dirty) { store('draft', JSON.stringify(C)); e.preventDefault(); } });
+addEventListener('beforeunload', e => { if (dirty) { store('draft', JSON.stringify(C)); store('draftBase', JSON.stringify(base)); e.preventDefault(); } });
 function askToken(err) {
   const i = el('input', { type: 'password', placeholder: 'github_pat_…', autocomplete: 'off', ariaLabel: 'Mã truy cập GitHub' }), steps = el('ol');
   steps.innerHTML = '<li>Đăng nhập GitHub bằng tài khoản <b>melinenguyen-work</b>, mở <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">trang tạo mã</a>.</li><li>Repository access: chọn <b>Only select repositories</b>, rồi chọn <b>melinenguyen-work.github.io</b>.</li><li>Permissions: thêm <b>Contents</b>, để <b>Read and write</b>.</li><li>Bấm Generate, copy mã và dán vào đây.</li>';
@@ -288,6 +300,8 @@ async function start() {
   let mine = d && JSON.parse(d); const from = await load('draftBase');
   if (mine && from && from !== JSON.stringify(base)) mine = merge(JSON.parse(from), mine, base);
   else if (mine && !from && !confirm('Có bản sửa dở từ trước lần cập nhật mới nhất. Bấm OK để giữ bản sửa dở, bấm Cancel để dùng bản mới trên web.')) { mine = null; await store('draft'); }
+  if (mine && same(mine, base)) { mine = null; await store('draft'); }
+  if (mine) { await store('draft', JSON.stringify(mine)); await store('draftBase', JSON.stringify(base)); }
   C = mine || structuredClone(base); dirty = !!mine; $('#pub').disabled = $('#undo').disabled = !mine;
   nav();
   open(cur); preview(); say(mine ? 'Đã mở lại phần bà đang sửa dở' : 'Sẵn sàng. Đăng qua ' + back.name + '.');
