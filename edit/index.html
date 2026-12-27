@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Sửa portfolio</title>
+<link rel="icon" href="../assets/img/favicon.png">
+<link rel="stylesheet" href="../fonts.css">
+<style>
+:root{--bg:#0c0c0c;--card:#161616;--line:#3a3939;--mid:#adadac;--soft:#f2f2f2;--sans:'Sora',Helvetica,Arial,sans-serif;--serif:'Libre Baskerville',Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0;height:100dvh;display:grid;grid-template:64px 1fr/210px minmax(380px,1fr) minmax(0,1.25fr);background:var(--bg);color:var(--soft);font:300 .92rem/1.55 var(--sans)}
+em{font-family:var(--serif)}
+button,input,textarea,select{font:inherit;color:inherit}
+button{background:none;border:1px solid #605e5e;border-radius:99px;min-height:36px;padding:.25rem .95rem;cursor:pointer;transition:background .2s,color .2s}
+button:hover{background:var(--soft);color:#000}
+button:disabled{opacity:.4;pointer-events:none}
+.solid{background:var(--soft);color:#000}.solid:hover{background:#fff}
+:focus-visible{outline:2px solid #fff;outline-offset:2px}
+header{grid-column:1/-1;display:flex;align-items:center;gap:.8rem;padding:0 1.2rem;border-bottom:1px solid var(--line)}
+header h1{font-size:1.15rem;font-weight:200;margin:0 auto 0 0;white-space:nowrap}
+#see{color:#fff;font-size:.88rem;white-space:nowrap}
+#state{color:var(--mid);font-size:.84rem;text-align:right}
+nav{border-right:1px solid var(--line);overflow:auto;padding:.8rem .6rem;display:grid;align-content:start;gap:.1rem}
+nav button{border:0;text-align:left;border-radius:10px;color:var(--mid);min-height:40px}
+nav button:hover{background:#222;color:#fff}
+nav [aria-current]{background:#262626;color:#fff}
+#form{overflow:auto;padding:1.4rem 1.5rem 6rem}
+#form>h2{font-weight:200;font-size:1.7rem;margin:0 0 .3rem}
+.tip{color:var(--mid);font-size:.84rem;margin:0 0 1.4rem}
+.f{display:grid;grid-template-columns:minmax(0,1fr);gap:.35rem;margin-bottom:1.05rem}
+.f>label,.f>.l{font-size:.82rem;color:var(--mid)}
+input:not([type=file]):not([type=checkbox]),textarea{width:100%;background:#000;border:1px solid #454444;border-radius:10px;padding:.55rem .8rem;resize:vertical}
+textarea{min-height:2.7rem;field-sizing:content;overflow:hidden}
+input:focus,textarea:focus{border-color:#fff;outline:0}
+details{border:1px solid var(--line);border-radius:14px;margin-bottom:.6rem;background:var(--card)}
+summary{display:flex;align-items:center;gap:.7rem;padding:.55rem .8rem;cursor:pointer;list-style:none;min-height:50px}
+summary::-webkit-details-marker{display:none}
+summary img{width:36px;height:36px;object-fit:cover;border-radius:6px;background:#333;flex:none}
+summary span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+summary .t{display:flex;gap:.25rem}
+.t button{border:0;min-height:32px;min-width:32px;padding:0 .45rem;color:var(--mid);font-size:.8rem}
+.t button:hover{color:#000}
+.in{padding:.5rem 1rem 1rem}
+.grp{border-left:1px solid var(--line);padding-left:1rem;margin-bottom:1.3rem}
+.grp>.l{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.img{display:flex;gap:.8rem;align-items:center;border:1px dashed #605e5e;border-radius:12px;padding:.6rem}
+.img.over,.pics.over{border-color:#fff;background:#222}
+.img img{width:84px;height:84px;object-fit:cover;border-radius:8px;background:repeating-conic-gradient(#2a2a2a 0 25%,#1c1c1c 0 50%) 0/16px 16px}
+.img div{display:grid;gap:.4rem;justify-items:start;font-size:.82rem;color:var(--mid);min-width:0}
+.pics{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:.5rem;border:1px dashed #605e5e;border-radius:12px;padding:.6rem}
+.pics figure{margin:0;position:relative;aspect-ratio:1;border-radius:8px;overflow:hidden;background:#222}
+.pics img{width:100%;height:100%;object-fit:cover}
+.pics figure div{position:absolute;inset:auto 0 0;display:flex;justify-content:center;background:rgba(0,0,0,.72)}
+.pics figure button{border:0;min-height:28px;padding:0 .5rem;font-size:.8rem}
+.pics>button{border-radius:8px;aspect-ratio:1;height:auto}
+#view{border-left:1px solid var(--line);display:grid;grid-template-rows:auto 1fr;min-width:0;background:#000}
+#view>div{display:flex;gap:.5rem;padding:.5rem .8rem;align-items:center;font-size:.82rem;color:var(--mid);border-bottom:1px solid var(--line)}
+#view>div span{margin-right:auto}
+#wrapf{overflow:hidden;position:relative}
+iframe{border:0;transform-origin:0 0;background:#000;position:absolute;left:0;top:0}
+dialog{background:var(--card);color:inherit;border:1px solid var(--line);border-radius:18px;padding:1.8rem;width:min(600px,100% - 2rem);max-height:85dvh}
+dialog::backdrop{background:rgba(0,0,0,.7)}
+dialog h2{font-weight:200;margin:0 0 .8rem}
+dialog ol{padding-left:1.2rem;display:grid;gap:.4rem}dialog a{color:#fff}
+.row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem}
+.hist{display:grid;gap:.4rem;margin-top:1rem}.hist button{text-align:left;border-radius:10px;width:100%}
+@media(max-width:1050px){body{grid-template:auto auto 1fr/1fr}header{flex-wrap:wrap;padding:.6rem 1rem}nav{display:flex;overflow-x:auto;border:0;border-bottom:1px solid var(--line)}nav button{white-space:nowrap}#view{display:none}body.pv #view{display:grid}body.pv #form{display:none}}
+@media(min-width:1051px){#pv{display:none}}
+.ord ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}.ord li{border:1px solid #3a3939;border-radius:12px;background:#1b1b1b;position:relative}.ord .inner{padding:0 10px 10px 30px}.ord .inner li{background:#242424}
+.ord .row{margin:0;flex-wrap:nowrap;display:flex;align-items:center;gap:6px;padding:7px 9px}.ord .grip{cursor:grab;color:#8d8b8b;padding:4px 6px;font-size:1.1rem}.ord .nm{flex:1;text-align:left;border:0;background:none;padding:6px 2px;min-width:0}
+.ord .off>.row .nm,.ord .off>.row .grip{opacity:.4;text-decoration:line-through}.ord .held{opacity:.35}.ord .hi::before,.ord .lo::before{content:"";position:absolute;left:6px;right:6px;height:3px;border-radius:3px;background:#fff}.ord .hi::before{top:-5px}.ord .lo::before{bottom:-5px}
+.ord .fix{color:#8d8b8b;font-size:.85rem;padding:10px 12px;border:1px dashed #3a3939;border-radius:12px;margin:6px 0}#nav .sub{padding-left:1.6rem}
+</style>
+</head>
+<body>
+<header><h1>Sửa <em>portfolio</em></h1><span id="state" role="status"></span><button id="pv">Xem thử</button><button id="hist">Bản cũ</button><button id="undo">Bỏ thay đổi</button><a id="see" target="_blank" rel="noopener" hidden>Mở web</a><button id="pub" class="solid">Đăng lên web</button></header>
+<nav id="nav" aria-label="Các phần"></nav>
+<main id="form"></main>
+<section id="view" aria-label="Xem trước"><div><span>Xem trước. Bấm vào chữ hoặc ảnh để nhảy tới ô sửa.</span><button data-w="1440">Máy tính</button><button data-w="390">Điện thoại</button></div><div id="wrapf" style="padding:0;border:0"><iframe id="frame" title="Xem trước portfolio"></iframe></div></section>
+<dialog id="dlg"></dialog>
+<script src="../ratios.js"></script>
+<script>
+(() => {
+const REPO = 'melinenguyen-work/melinenguyen-work.github.io';
+const $ = s => document.querySelector(s), el = (t, p = {}, ...k) => { const e = Object.assign(document.createElement(t), p); e.append(...k.filter(x => x != null)); return e; };
+const SEC = { layout: 'Thứ tự các phần', hero: 'Mở đầu', experience: 'Kinh nghiệm', monument: 'Monument: giới thiệu', results: 'Kết quả', rebrand: 'Brand world', thinking: 'Tư duy (lưới slide)', feed: 'Instagram', press: 'Báo chí', love: 'Sentiment và mentions', campaigns: 'Campaigns', agents: 'AI agents', skills: 'Kỹ năng', tiktok: 'TikTok', archive: 'Archive và chứng chỉ', words: 'Thơ và podcast', contact: 'Liên hệ', site: 'Chung (email)' };
+const TIP = { layout: 'Kéo thả, hoặc bấm mũi tên. Mở đầu luôn ở trên cùng, Liên hệ luôn ở dưới cùng. Menu và các nút nhảy trên web tự đổi theo.', experience: 'Mỗi công việc là một mốc trên timeline, mốc đầu là hiện tại. Mỗi mốc có thể có nhiều logo.', rebrand: 'Mỗi move là một nan của wheel. Nên giữ đúng 8 move, vì nan ảnh được cắt theo góc của 8 phần.', thinking: 'Card có film sẽ rộng gấp đôi. Card creative direction: ảnh đầu của mục Ảnh là hình lớn, dưới là hình thành phẩm.', feed: 'Bài đăng tự cập nhật, bà chỉ cần sửa chữ ở đây.', tiktok: 'Video tự cập nhật, bà chỉ cần sửa chữ ở đây.', love: 'Số sao để 0 nếu là bình luận trên mạng xã hội.', site: 'Email này hiện ở phần liên hệ. Nơi nhận tin từ form là Google Form riêng.', words: 'Nội dung từng bài thơ nằm ở trang riêng; ở đây là 4 bài nổi bật.' };
+const LAB = { order: 'Thứ tự các nút lọc (gõ đúng tên nhóm)', bridge: 'Câu dẫn vào Monument (phần trong *dấu sao* sẽ nghiêng)', shots: 'Hình thành phẩm (4 hình đầu hiện trên card)', credit: 'Dòng credit dưới wheel', creditName: 'Tên trong credit', creditUrl: 'Link credit', title: 'Tiêu đề', intro: 'Giới thiệu', text: 'Nội dung', items: 'Danh sách', name: 'Tên', url: 'Link', link: 'Link', linkText: 'Chữ trên nút', links: 'Các link', img: 'Ảnh', pics: 'Ảnh', role: 'Vị trí', company: 'Công ty', time: 'Thời gian', sum: 'Tóm tắt', points: 'Các ý chính', jobs: 'Công việc', about: 'Về tui', say: 'Câu nổi bật', quiet: 'Dòng chữ nhỏ', logo: 'Logo', facts: 'Thông tin', k: 'Mục', v: 'Giá trị', big: 'Con số lớn', cut: 'Chữ khắc trên khối', line: 'Dòng giải thích', how: 'Cách làm', skills: 'Kỹ năng', chart: 'Biểu đồ', tab: 'Tên tab', note: 'Ghi chú', moves: '8 moves của wheel', case: 'Câu chốt của move', did: 'Phân tích (mỗi dòng một ý)', result: 'Dòng kết', aesop: 'Bằng chứng', aesopTitle: 'Tiêu đề phần Aesop', aesopText: 'Lời dẫn phần Aesop', quote: 'Trích dẫn', who: 'Ai nói', before: 'Ảnh trước', after: 'Ảnh sau', beforeLabel: 'Nhãn ảnh trước', afterLabel: 'Nhãn ảnh sau', walls: 'Các lưới slide', handle: 'Tên tài khoản', head: 'Tiêu đề bài báo', kind: 'Loại', score: 'Điểm sentiment (0 tới 100)', scoreName: 'Tên điểm', scoreNote: 'Cách tính', cards: 'Các thẻ', stars: 'Số sao (0 tới 5)', brand: 'Brand', when: 'Khi nào', kv: 'Key visual', brief: 'Đề bài', call: 'Quyết định của tui', ran: 'Đã chạy gì', outcome: 'Kết quả đạt được', slides: 'Slide từ deck', posts: 'Bài đăng', cap: 'Chú thích', h: 'Tiêu đề', p: 'Mô tả', video: 'Video', poster: 'Ảnh bìa video', does: 'Nó làm gì', built: 'Build thế nào', effect: 'Hiệu quả cho brand', tools: 'Công cụ', stack: 'Logo công cụ', stackTitle: 'Tiêu đề phần công cụ', small: 'Agent nhỏ', smallTitle: 'Tiêu đề agent nhỏ', cafeTitle: 'Tiêu đề Insight Café', cafeText: 'Mô tả Insight Café', cafeImg: 'Ảnh Insight Café', cafeUrl: 'Link demo', cafeRepo: 'Link GitHub', proof: 'Bằng chứng', year: 'Năm', cover: 'Ảnh bìa', got: 'Kết quả', certs: 'Chứng chỉ', by: 'Nơi cấp', button: 'Chữ trên nút', podcast: 'Link nhúng podcast', poems: 'Thơ nổi bật', topics: 'Lựa chọn trong form', email: 'Email', badge: 'Chữ trên huy hiệu xoay', hello: 'Lời chào', welcome: 'Dòng chào mừng', lede: 'Câu giới thiệu', now: 'Hiện tại', portrait: 'Ảnh chân dung', arc: 'Chữ vòng quanh ảnh', mantra: 'Câu châm ngôn', type: 'Loại biểu đồ', x: 'Nhãn trục ngang', s: 'Các đường', n: 'Tên', rows: 'Các hàng', unit: 'Đơn vị', band: 'Khoảng mục tiêu', on: 'Nổi bật', headline: 'Tiêu đề cạnh wheel', hint: 'Dòng nhắc bấm vào wheel', faces: 'Gương mặt cộng đồng', walls: 'Các plan', cap: 'Nhóm hoặc chú thích', insight: 'Insight', out: 'Các kênh', split: 'Điểm theo nguồn', podName: 'Tên podcast', podUrl: 'Link podcast', podText: 'Mô tả podcast', episodes: 'Các tập', wedge: 'Nan trên wheel (ảnh PNG/WebP nền trong, hình nan quạt)', logos: 'Logo (nên dùng logo trắng nền trong)', tag: 'Logo dính ở góc khi cuộn', films: 'Các film', id: 'Mã tập Spotify', plain: 'Mô tả, không phải trích dẫn (1 hoặc 0)' };
+const IMG = /^(img|logo|kv|cover|portrait|poster|before|after|cafeImg|wedge|tag)$/, IMGS = /^(pics|slides|logos|shots)$/, LOGOS = 'claude, openai, modelcontextprotocol, python, githubactions, github, slack, shopify, klaviyo, meta, gmail, googlesheets, googleslides, googledrive, instagram, tiktok, pinterest, figma, canva, html5, javascript';
+let C, base, cur = 'hero', files = {}, dirty = false, back, timer, width = 1440;
+const say = t => $('#state').textContent = t, short = v => String(v || '').replace(/\*/g, '');
+
+/* ---------- unsaved work survives a closed tab ---------- */
+const db = new Promise((ok, no) => { const r = indexedDB.open('portfolio-edit', 1); r.onupgradeneeded = () => r.result.createObjectStore('k'); r.onsuccess = () => ok(r.result); r.onerror = no; });
+const store = async (k, v) => { const t = (await db).transaction('k', 'readwrite').objectStore('k'); v === undefined ? t.delete(k) : t.put(v, k); };
+const load = async k => new Promise(async ok => { const r = (await db).transaction('k').objectStore('k').get(k); r.onsuccess = () => ok(r.result); r.onerror = () => ok(); });
+
+/* ---------- where changes go: this Mac, or GitHub from anywhere ---------- */
+const j = async (u, o) => { const r = await fetch(u, o), t = await r.text(); let d; try { d = JSON.parse(t); } catch { d = {}; } if (!r.ok) throw Error(d.message || d.error || r.status); return d; };
+const parse = t => JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1));
+const Local = {
+  name: 'máy này', read: () => fetch('../content.js', { cache: 'no-store' }).then(r => r.text()),
+  publish: (list, msg) => j('/api/publish', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ files: list, message: msg }) }),
+  history: () => j('/api/history'), at: s => j('/api/at?sha=' + s).then(d => d.text)
+};
+const GitHub = tk => {
+  const api = (p, o = {}) => j(`https://api.github.com/repos/${REPO}/${p}`, { cache: 'no-store', ...o, headers: { Authorization: 'Bearer ' + tk, Accept: 'application/vnd.github+json' }, body: o.body && JSON.stringify(o.body) });
+  const raw = async ref => { const d = await api('contents/content.js?ref=' + ref); return new TextDecoder().decode(Uint8Array.from(atob(d.content.replace(/\s/g, '')), c => c.charCodeAt(0))); };
+  return {
+    name: 'GitHub', read: () => raw('main'),
+    async publish(list, msg) {
+      const head = (await api('git/ref/heads/main')).object.sha, tree = (await api('git/commits/' + head)).tree.sha, t = [];
+      for (const f of list) t.push({ path: f.path, mode: '100644', type: 'blob', sha: (await api('git/blobs', { method: 'POST', body: { content: f.b64, encoding: 'base64' } })).sha });
+      const nt = await api('git/trees', { method: 'POST', body: { base_tree: tree, tree: t } }), c = await api('git/commits', { method: 'POST', body: { message: msg, tree: nt.sha, parents: [head] } });
+      await api('git/refs/heads/main', { method: 'PATCH', body: { sha: c.sha } });
+    },
+    history: async () => (await api('commits?path=content.js&per_page=15')).map(c => ({ sha: c.sha, when: c.commit.committer.date, message: c.commit.message })), at: raw
+  };
+};
+
+/* ---------- pictures: shrink in the browser, keep as webp ---------- */
+async function addImage(file) {
+  if (!file || !file.type.startsWith('image/')) throw Error('File này không phải ảnh');
+  const b = await createImageBitmap(file), k = Math.min(1, 1600 / Math.max(b.width, b.height)), c = el('canvas', { width: Math.round(b.width * k), height: Math.round(b.height * k) });
+  c.getContext('2d').drawImage(b, 0, 0, c.width, c.height);
+  let blob = await new Promise(r => c.toBlob(r, 'image/webp', .84)), ext = 'webp';
+  if (blob.type !== 'image/webp') { blob = await new Promise(r => c.toBlob(r, 'image/jpeg', .86)); ext = 'jpg'; }
+  const slug = file.name.replace(/\.\w+$/, '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd').replace(/[^a-z0-9]+/gi, '-').toLowerCase().replace(/^-|-$/g, '').slice(0, 30) || 'anh', path = `assets/up/${slug}-${Date.now().toString(36)}${Math.random().toString(36).slice(2, 5)}.${ext}`;
+  files[path] = { blob, url: URL.createObjectURL(blob), ar: +(c.width / c.height).toFixed(3) }; await store('files', Object.fromEntries(Object.entries(files).map(([p, f]) => [p, { blob: f.blob, ar: f.ar }]))); return path;
+}
+async function addVideo(file) {
+  if (!file || file.type !== 'video/mp4') throw Error('Cần file video .mp4'); if (file.size > 20e6) throw Error('Video nên dưới 20 MB');
+  const slug = file.name.replace(/\.\w+$/, '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd').replace(/[^a-z0-9]+/gi, '-').toLowerCase().replace(/^-|-$/g, '').slice(0, 30) || 'video', path = `assets/up/${slug}-${Date.now().toString(36)}.mp4`;
+  files[path] = { blob: file, url: URL.createObjectURL(file), ar: 0 }; await store('files', Object.fromEntries(Object.entries(files).map(([p, f]) => [p, { blob: f.blob, ar: f.ar }]))); return path;
+}
+function film(v, set, again) { const pickV = () => { const i = el('input', { type: 'file', accept: 'video/mp4' }); i.onchange = async () => { say('Đang thêm video…'); try { set(await addVideo(i.files[0])); touch(); again(); } catch (e) { say('Không thêm được video: ' + e.message); } }; i.click(); }; return el('div', { className: 'img' }, v ? el('video', { src: src(v), muted: true, controls: true, width: 150 }) : null, el('div', {}, el('button', { type: 'button', textContent: v ? 'Đổi video' : 'Chọn video', onclick: pickV }), 'file .mp4, dưới 20 MB', v ? el('button', { type: 'button', textContent: 'Bỏ video', onclick: () => { set(''); touch(); again(); } }) : null)); }
+const src = p => !p ? '' : files[p] ? files[p].url : /^(https?:|data:)/.test(p) ? p : '../' + p;
+const choose = (multi, fn) => { const i = el('input', { type: 'file', accept: 'image/*', multiple: multi }); i.onchange = () => take([...i.files], fn); i.click(); };
+const take = async (list, fn) => { say('Đang xử lý ảnh…'); try { const out = []; for (const f of list) out.push(await addImage(f)); fn(out); } catch (e) { say('Không thêm được ảnh: ' + e.message); } };
+const drop = (box, fn) => { box.ondragover = e => { e.preventDefault(); box.classList.add('over'); }; box.ondragleave = () => box.classList.remove('over'); box.ondrop = e => { e.preventDefault(); box.classList.remove('over'); take([...e.dataTransfer.files], fn); }; };
+
+/* ---------- change, save draft, refresh preview ---------- */
+function touch() { dirty = true; $('#pub').disabled = $('#undo').disabled = false; say('Có thay đổi chưa đăng'); clearTimeout(timer); timer = setTimeout(() => { store('draft', JSON.stringify(C)); store('draftBase', JSON.stringify(base)); preview(); }, 700); }
+function preview() {
+  let t = JSON.stringify(C); for (const p in files) t = t.split(JSON.stringify(p)).join(JSON.stringify(files[p].url));
+  sessionStorage.draft = t; const was = document.activeElement, sel = was && was.selectionStart, f = $('#frame'), w = f.contentWindow; let y = null; try { if (w.location.pathname.length > 1) y = w.scrollY; } catch {}
+  f.onload = () => { try { const d = f.contentDocument; d.documentElement.style.scrollBehavior = 'auto'; if (y !== null) f.contentWindow.scrollTo(0, y); if (goal) { d.getElementById(goal)?.scrollIntoView(); goal = null; } if (was && was.isConnected && /^(INPUT|TEXTAREA)$/.test(was.tagName) && document.activeElement === f) { was.focus({ preventScroll: true }); try { was.setSelectionRange(sel, sel); } catch {} } d.addEventListener('click', e => { const t = e.target.closest('[data-t],[data-src]'); if (!t || e.target.closest('a[href^="#"],button')) return; e.preventDefault(); jump(t.dataset.t || t.dataset.src); }, true); } catch {} };
+  f.src = '../index.html?draft=' + Date.now();
+}
+const jump = p => { open(p.split('.')[0]); const t = document.querySelector(`[data-p="${p}"]`); if (t) { t.scrollIntoView({ block: 'center' }); (t.querySelector('input,textarea,button') || t).focus(); } };
+const fit = () => { const b = $('#wrapf').getBoundingClientRect(), k = Math.min(1, b.width / width), f = $('#frame'); f.style.width = width + 'px'; f.style.height = b.height / k + 'px'; f.style.transform = `scale(${k})`; f.style.left = Math.max(0, (b.width - width * k) / 2) + 'px'; };
+new ResizeObserver(fit).observe($('#wrapf')); document.querySelectorAll('[data-w]').forEach(b => b.onclick = () => { width = +b.dataset.w; fit(); });
+
+/* ---------- the form draws itself from the content ---------- */
+const lab = k => LAB[k] || k;
+const blank = v => Array.isArray(v) ? [] : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).filter(([k]) => k !== 'chart').map(([k, x]) => [k, blank(x)])) : typeof v === 'number' ? 0 : '';
+function text(v, set) { const long = v.length > 60 || v.includes('\n'), i = el(long ? 'textarea' : 'input', { value: v }); if (long) i.rows = 2; i.oninput = () => { set(i.value); touch(); }; return i; }
+function lines(v, set, to, from, hint) { const i = el('textarea', { value: v.map(to).join('\n'), rows: Math.max(2, v.length), placeholder: hint || 'Mỗi dòng một ý' }); i.oninput = () => { set(i.value.split('\n').filter(x => x.trim()).map(from)); touch(); }; return i; }
+function image(v, set, again) { const box = el('div', { className: 'img' }, el('img', { src: src(v), alt: '' }), el('div', {}, el('button', { type: 'button', textContent: v ? 'Đổi ảnh' : 'Chọn ảnh', onclick: () => choose(false, ([p]) => { set(p); touch(); again(); }) }), 'hoặc kéo thả ảnh vào đây', v ? el('button', { type: 'button', textContent: 'Bỏ ảnh', onclick: () => { set(''); touch(); again(); } }) : null)); drop(box, ([p]) => { if (p) { set(p); touch(); again(); } }); return box; }
+function images(a, again) {
+  const box = el('div', { className: 'pics' }), go = () => { touch(); again(); };
+  a.forEach((p, i) => box.append(el('figure', {}, el('img', { src: src(p), alt: '' }), el('div', {}, el('button', { type: 'button', textContent: '←', title: 'Đưa lên trước', disabled: !i, onclick: () => { [a[i - 1], a[i]] = [a[i], a[i - 1]]; go(); } }), el('button', { type: 'button', textContent: 'Xoá', onclick: () => { a.splice(i, 1); go(); } })))));
+  box.append(el('button', { type: 'button', textContent: 'Thêm ảnh', onclick: () => choose(true, l => { a.push(...l); go(); }) })); drop(box, l => { a.push(...l); go(); }); return box;
+}
+const opened = new Set();
+function list(a, path) {
+  const box = el('div');
+  const draw = () => {
+    box.replaceChildren(); const all = a.length ? a : get(base, path) || [], tpl = all.reduce((m, x) => x && typeof x === 'object' && Object.keys(x).length < Object.keys(m).length ? x : m, all[0]);
+    a.forEach((it, i) => {
+      const key = path + '.' + i, name = short(it.title || (it.steps ? it.name : it.role) || it.name || it.tab || it.quote || it.at || it.text || it.k || it.cap || it.n) || 'Mục mới', im = [it.kv, it.wedge, it.img, it.cover, it.poster, it.logos?.[0], it.pics?.[0]?.img, it.pics?.[0]].find(x => x && typeof x === 'string');
+      const act = (t, title, fn, off) => el('button', { type: 'button', textContent: t, title, ariaLabel: `${title}: ${name}`, disabled: !!off, onclick: e => { e.preventDefault(); e.stopPropagation(); fn(); opened.clear(); touch(); draw(); } });
+      const inn = el('div', { className: 'in' }), d = el('details', { open: opened.has(key) }, el('summary', {}, im ? el('img', { src: src(im), alt: '' }) : null, el('span', { textContent: name }), el('div', { className: 't' }, act('↑', 'Lên', () => { [a[i - 1], a[i]] = [a[i], a[i - 1]]; }, !i), act('↓', 'Xuống', () => { [a[i + 1], a[i]] = [a[i], a[i + 1]]; }, i === a.length - 1), act('Nhân đôi', 'Nhân đôi', () => a.splice(i + 1, 0, structuredClone(it))), act('Xoá', 'Xoá', () => { if (confirm(`Xoá “${name}”?`)) a.splice(i, 1); }))), inn);
+      const fill = () => { if (!inn.childNodes.length) inn.append(...fields(it, key)); }; if (d.open) fill();
+      d.ontoggle = () => { if (d.open) { opened.add(key); fill(); } else opened.delete(key); }; box.append(d);
+    });
+    if (tpl) box.append(el('button', { type: 'button', textContent: 'Thêm mục mới', onclick: () => { a.push(blank(tpl)); opened.add(path + '.' + (a.length - 1)); touch(); draw(); box.lastElementChild.previousElementSibling?.scrollIntoView({ block: 'center', behavior: 'smooth' }); } }));
+  };
+  draw(); return box;
+}
+/* a draft started on an older version: keep only what was really edited, on top of the new version */
+const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+const merge = (old, mine, now) => { if (same(old, mine)) return now; if (same(old, now) || typeof mine !== 'object' || typeof now !== 'object' || !mine || !now || !old || Array.isArray(mine) !== Array.isArray(now)) return mine; if (Array.isArray(mine) && (mine.length !== old.length || now.length !== old.length)) return mine; const r = Array.isArray(now) ? [...now] : { ...now }; for (const k in now) if (k in mine) r[k] = merge(old[k], mine[k], now[k]); return r; };
+const get = (o, p) => p.split('.').reduce((x, k) => x?.[k], o);
+function field(o, k, path) {
+  const v = o[k], p = path + '.' + k, set = x => o[k] = x, wrap = el('div', { className: 'f' }); wrap.dataset.p = p;
+  const draw = () => {
+    const cur = o[k]; let c, plain = false;
+    if (IMGS.test(k) && Array.isArray(cur)) c = images(cur, draw);
+    else if (IMG.test(k) && typeof cur === 'string') c = image(cur, set, draw);
+    else if (k === 'video' && typeof cur === 'string') c = film(cur, set, draw);
+    else if (Array.isArray(cur)) {
+      const sample = cur[0] ?? (get(base, p) || [])[0];
+      if (Array.isArray(sample)) c = lines(cur, set, r => r.join(' | '), r => r.split('|').map((x, i) => i ? +x.trim() || 0 : x.trim()), 'Tên | số | số');
+      else if (sample && typeof sample === 'object') c = list(cur, p);
+      else if (typeof sample === 'number') { c = el('input', { value: cur.join(', ') }); c.oninput = () => { set(c.value.split(',').map(x => +x.trim() || 0)); touch(); }; }
+      else if (k === 'x') { c = el('input', { value: cur.join(', ') }); c.oninput = () => { set(c.value.split(',').map(x => x.trim())); touch(); }; }
+      else { c = lines(cur, set, x => x, x => x); if ((k === 'tools' && !path.startsWith('skills')) || k === 'stack') c.title = c.placeholder = 'Tên có sẵn: ' + LOGOS; }
+    }
+    else if (cur && typeof cur === 'object') { c = el('div', { className: 'grp' }, el('div', { className: 'l', textContent: lab(k) }), ...fields(cur, p)); plain = true; }
+    else if (typeof cur === 'number') { c = el('input', { type: 'number', value: cur, step: 'any' }); c.oninput = () => { set(+c.value); touch(); }; }
+    else c = text(String(cur ?? ''), set);
+    if (/^(INPUT|TEXTAREA)$/.test(c.tagName)) { c.id = p; wrap.replaceChildren(el('label', { htmlFor: p, textContent: lab(k) }), c); } else wrap.replaceChildren(...(plain ? [] : [el('div', { className: 'l', textContent: lab(k) })]), c);
+  };
+  draw(); return wrap;
+}
+const fields = (o, path) => Object.keys(o).map(k => field(o, k, path));
+/* ---------- the order of the page ---------- */
+const PAGE = ['experience', 'thinking', 'campaigns', 'monument', 'agents', 'skills', 'tiktok', 'archive', 'words'], CHAP = ['results', 'rebrand', 'thinking', 'feed', 'press', 'love'];
+const order = () => { const L = C.layout ||= {}, seen = new Set(), once = (a, ok) => (a || []).filter(x => ok(x) && !seen.has(x) && seen.add(x)); L.page = once(L.page, x => PAGE.includes(x) || CHAP.includes(x)); L.monument = once(L.monument, x => CHAP.includes(x)); PAGE.forEach(x => seen.has(x) || (seen.add(x), L.page.push(x))); CHAP.forEach(x => seen.has(x) || L.monument.push(x)); L.hidden = [...new Set(L.hidden || [])]; return L; };
+const nice = k => k === 'monument' ? 'Main monument (CoBa’s Daughter)' : SEC[k];
+let goal = null, held = null;
+function layoutForm() {
+  const box = el('div', { className: 'ord' });
+  const draw = () => {
+    const L = order(), done = k => { goal = k; touch(); nav(); draw(); };
+    const put = (k, to, before) => { if (to === 'monument' && !CHAP.includes(k)) return; for (const n of ['page', 'monument']) L[n] = L[n].filter(x => x !== k); const i = before ? L[to].indexOf(before) : -1; L[to].splice(i < 0 ? L[to].length : i, 0, k); done(k); };
+    const btn = (t, title, fn, off) => el('button', { type: 'button', textContent: t, title, ariaLabel: title, disabled: !!off, onclick: fn });
+    const rows = n => { const ul = el('ul', { className: n === 'monument' ? 'inner' : '' }); ul.dataset.n = n;
+      L[n].forEach((k, i) => { const off = L.hidden.includes(k), li = el('li', { draggable: true, className: off ? 'off' : '' });
+        li.append(el('div', { className: 'row' }, el('span', { className: 'grip', textContent: '⠿', title: 'Kéo để đổi chỗ' }), el('button', { type: 'button', className: 'nm', textContent: nice(k), title: 'Mở phần này để sửa chữ và ảnh', onclick: () => show(k) }),
+          btn('↑', `Đưa ${nice(k)} lên`, () => put(k, n, L[n][i - 1]), !i), btn('↓', `Đưa ${nice(k)} xuống`, () => put(k, n, L[n][i + 2]), i === L[n].length - 1),
+          CHAP.includes(k) ? btn(n === 'page' ? 'Vào Monument' : 'Ra ngoài', n === 'page' ? 'Đưa vào trong Main monument' : 'Tách thành phần riêng, đặt ngay trước Main monument', () => n === 'page' ? put(k, 'monument') : put(k, 'page', 'monument')) : null,
+          btn(off ? 'Hiện' : 'Ẩn', off ? 'Hiện lại trên web' : 'Ẩn khỏi web, nội dung vẫn giữ', () => { L.hidden = off ? L.hidden.filter(x => x !== k) : [...L.hidden, k]; done(k); })));
+        li.ondragstart = e => { e.stopPropagation(); held = k; e.dataTransfer.effectAllowed = 'move'; e.dataTransfer.setData('text/plain', k); setTimeout(() => li.classList.add('held')); };
+        li.ondragend = () => { held = null; draw(); };
+        li.ondragover = e => { if (!held || held === k || (n === 'monument' && !CHAP.includes(held)) || (k === 'monument' && e.target.closest('.inner'))) return; e.preventDefault(); e.stopPropagation(); const r = li.firstChild.getBoundingClientRect(), low = e.clientY > r.top + r.height / 2; box.querySelectorAll('.hi,.lo').forEach(x => x.classList.remove('hi', 'lo')); li.classList.add(low ? 'lo' : 'hi'); };
+        li.ondrop = e => { if (!held || held === k || !li.matches('.hi,.lo')) return; e.preventDefault(); e.stopPropagation(); const h = held, list = L[n].filter(x => x !== h), j = list.indexOf(k) + (li.classList.contains('lo') ? 1 : 0); held = null; put(h, n, list[j]); };
+        if (k === 'monument') li.append(rows('monument')); ul.append(li); });
+      return ul; };
+    box.replaceChildren(el('div', { className: 'fix', textContent: 'Mở đầu (cố định)' }), rows('page'), el('div', { className: 'fix', textContent: 'Liên hệ (cố định)' }));
+  };
+  draw(); return box;
+}
+function nav() {
+  const L = order(), seq = ['layout', 'hero', ...L.page.flatMap(k => k === 'monument' ? [k, ...L.monument] : [k]), 'contact', 'site'];
+  $('#nav').replaceChildren(...seq.filter(k => C[k]).map(k => { const b = el('button', { textContent: SEC[k], onclick: () => show(k) }); b.dataset.k = k; if (L.monument.includes(k)) b.className = 'sub'; if (k === cur) b.setAttribute('aria-current', 'true'); return b; }));
+}
+function open(k) {
+  cur = k; document.body.classList.remove('pv'); [...$('#nav').children].forEach(b => b.dataset.k === k ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current'));
+  $('#form').replaceChildren(el('h2', { textContent: SEC[k] || k }), el('p', { className: 'tip', textContent: (TIP[k] ? TIP[k] + ' ' : '') + (k === 'layout' ? '' : 'Đặt *chữ* giữa hai dấu sao để thành chữ nghiêng.') }), ...(k === 'layout' ? [layoutForm()] : fields(C[k], k))); $('#form').scrollTop = 0;
+}
+const show = k => { open(k); try { const d = $('#frame').contentDocument; if (k !== 'campaigns') d.querySelectorAll('dialog[open]').forEach(x => x.close()); const t = d.getElementById({ hero: 'home', site: 'contact' }[k] || k); t && t.scrollIntoView(); } catch {} };
+
+/* ---------- publish, undo, older versions ---------- */
+const b64 = async blob => { const u = new Uint8Array(await blob.arrayBuffer()); let s = ''; for (let i = 0; i < u.length; i += 32768) s += String.fromCharCode(...u.subarray(i, i + 32768)); return btoa(s); };
+const WEB = 'https://melinenguyen-work.github.io/'; let turn = 0;
+async function live(text) {
+  const me = ++turn, t0 = Date.now(); $('#see').hidden = true; say('Đã đăng. Đang chờ web cập nhật, thường dưới 2 phút…');
+  while (Date.now() - t0 < 3e5) {
+    await new Promise(r => setTimeout(r, 6000)); if (me !== turn) return;
+    try { if (await (await fetch(WEB + 'content.js?t=' + Date.now(), { cache: 'no-store' })).text() === text) { $('#see').href = WEB + '?t=' + Date.now(); $('#see').hidden = false; if (!dirty) say('Web đã cập nhật xong.'); return; } } catch {}
+  }
+  if (!dirty) say('Đã đăng, nhưng web chưa đổi sau 5 phút. GitHub có thể đang chậm.');
+}
+$('#pub').onclick = async () => {
+  clearTimeout(timer); $('#pub').disabled = true; say('Đang đăng…');
+  try {
+    const latest = parse(await back.read()); if (!same(latest, base)) { C = merge(base, C, latest); opened.clear(); nav(); open(cur); preview(); }
+    const t = JSON.stringify(C, null, 1), used = Object.keys(files).filter(p => t.includes(JSON.stringify(p))), L = [{ path: 'content.js', b64: await b64(new Blob(['window.C = ' + t + ';\n'])) }];
+    for (const p of used) L.push({ path: p, b64: await b64(files[p].blob) });
+    if (used.length) { used.forEach(p => { if (files[p].ar) AR[p] = files[p].ar; }); L.push({ path: 'ratios.js', b64: await b64(new Blob(['window.AR=' + JSON.stringify(AR) + ';\n'])) }); }
+    await back.publish(L, 'Edit from the hub'); base = structuredClone(C); dirty = false; await store('draft'); $('#undo').disabled = true; live('window.C = ' + t + ';\n');
+  } catch (e) { $('#pub').disabled = false; say('Chưa đăng được: ' + e.message); }
+};
+$('#undo').onclick = async () => { if (!confirm('Bỏ hết thay đổi chưa đăng?')) return; C = structuredClone(base); files = {}; dirty = false; nav(); await store('draft'); await store('files'); $('#pub').disabled = $('#undo').disabled = true; opened.clear(); open(cur); preview(); say('Đã quay về bản đang đăng'); };
+const dlg = $('#dlg'); dlg.onclick = e => e.target === dlg && dlg.close();
+$('#hist').onclick = async () => {
+  dlg.replaceChildren(el('h2', { textContent: 'Các bản đã đăng' }), el('p', { textContent: 'Đang tải…' })); dlg.showModal();
+  try { const H = await back.history(); dlg.replaceChildren(el('h2', { textContent: 'Các bản đã đăng' }), el('p', { className: 'tip', textContent: 'Chọn một bản để mở lại. Web chỉ đổi khi bà bấm Đăng.' }), el('div', { className: 'hist' }, ...H.map(h => el('button', { textContent: new Date(h.when).toLocaleString('vi-VN') + '  ·  ' + h.message, onclick: async () => { try { C = parse(await back.at(h.sha)); opened.clear(); nav(); open(cur); touch(); dlg.close(); } catch (e) { say('Không mở được bản này: ' + e.message); } } }))), el('div', { className: 'row' }, el('button', { textContent: 'Đóng', onclick: () => dlg.close() }))); }
+  catch (e) { dlg.replaceChildren(el('p', { textContent: 'Không tải được: ' + e.message }), el('button', { textContent: 'Đóng', onclick: () => dlg.close() })); }
+};
+$('#pv').onclick = () => { document.body.classList.toggle('pv'); fit(); };
+addEventListener('beforeunload', e => { if (dirty) { store('draft', JSON.stringify(C)); e.preventDefault(); } });
+function askToken(err) {
+  const i = el('input', { type: 'password', placeholder: 'github_pat_…', autocomplete: 'off', ariaLabel: 'Mã truy cập GitHub' }), steps = el('ol');
+  steps.innerHTML = '<li>Đăng nhập GitHub bằng tài khoản <b>melinenguyen-work</b>, mở <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">trang tạo mã</a>.</li><li>Repository access: chọn <b>Only select repositories</b>, rồi chọn <b>melinenguyen-work.github.io</b>.</li><li>Permissions: thêm <b>Contents</b>, để <b>Read and write</b>.</li><li>Bấm Generate, copy mã và dán vào đây.</li>';
+  dlg.replaceChildren(el('h2', { textContent: 'Kết nối GitHub' }), el('p', { className: 'tip', textContent: err || 'Chỉ làm một lần trên mỗi máy. Mã được lưu trong trình duyệt này.' }), steps, i, el('div', { className: 'row' }, el('button', { className: 'solid', textContent: 'Kết nối', onclick: () => { localStorage.ghToken = i.value.trim(); dlg.close(); start(); } }))); if (!dlg.open) dlg.showModal();
+}
+async function start() {
+  say('Đang mở…'); const local = /^(127\.0\.0\.1|localhost)$/.test(location.hostname) && await fetch('/api/ping').then(r => r.ok).catch(() => false);
+  if (!local && !localStorage.ghToken) return askToken();
+  back = local ? Local : GitHub(localStorage.ghToken);
+  try { base = parse(await back.read()); } catch (e) { return local ? say('Không đọc được nội dung: ' + e.message) : askToken('Mã chưa đúng hoặc đã hết hạn (' + e.message + '). Tạo mã mới rồi dán lại.'); }
+  const d = await load('draft'), f = await load('files') || {}; for (const p in f) files[p] = { ...f[p], url: URL.createObjectURL(f[p].blob) };
+  let mine = d && JSON.parse(d); const from = await load('draftBase');
+  if (mine && from && from !== JSON.stringify(base)) mine = merge(JSON.parse(from), mine, base);
+  else if (mine && !from && !confirm('Có bản sửa dở từ trước lần cập nhật mới nhất. Bấm OK để giữ bản sửa dở, bấm Cancel để dùng bản mới trên web.')) { mine = null; await store('draft'); }
+  C = mine || structuredClone(base); dirty = !!mine; $('#pub').disabled = $('#undo').disabled = !mine;
+  nav();
+  open(cur); preview(); say(mine ? 'Đã mở lại phần bà đang sửa dở' : 'Sẵn sàng. Đăng qua ' + back.name + '.');
+}
+start();
+})();
+</script>
+</body>
+</html>
