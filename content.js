@@ -7,9 +7,9 @@ window.C = {
   "hello": "Greetings!",
   "name": "I’m *Méline Nguyen*",
   "welcome": "Welcome to my *Vault.*",
-  "lede": "Brand thinker and doer. I drive impactful brands with strategic aestheticity and management.",
+  "lede": "Brand thinker and doer. I manage brands by connecting the dots between what people care about, what businesses need, what makes a brand worth remembering, and my aesthetics.",
   "now": "Now: Brand Lead at Lixibox, leading CoBa’s Daughter in the United States.",
-  "portrait": "assets/img/portrait.webp",
+  "portrait": "assets/up/img-0215-my5txz7kkyv.webp",
   "arc": "or Phuong Anh Nguyen if you ask",
   "links": [
    {
@@ -850,8 +850,8 @@ window.C = {
   "creditUrl": "https://www.brandeye.world/p/the-eight-moves-behind-every-cult"
  },
  "thinking": {
-  "title": "The thinking *behind it*",
-  "intro": "Real plans, each kept apart. Pages are blurred to protect the brands; creative direction stays clear. What matters is the decision each one had to carry.",
+  "title": "The thinking *behind everything*",
+  "intro": "From shaping brand strategies and building ecosystems to managing every brand-to-customer touchpoint, I like being close to the work — understanding how each moving part connects and what it takes to make things happen.  Because a good strategy should never look good only on paper.",
   "walls": [
    {
     "name": "What she needs, in her own words",
@@ -1672,7 +1672,7 @@ window.C = {
  },
  "campaigns": {
   "title": "My I-made-it *Campaigns*",
-  "intro": "Ten integrated campaigns across three brands. Pick one to see the challenge, the idea, and how it lived in owned, earned and paid channels.",
+  "intro": "Less talking about what could be. More making it happen.\n\nA collection of ideas I took from thought to reality — campaigns, collaborations, and creative experiments built around real opportunities, real people, and real business goals.",
   "items": [
    {
     "brand": "CoBa’s Daughter",
