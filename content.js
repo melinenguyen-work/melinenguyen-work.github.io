@@ -366,17 +366,17 @@ window.C = {
  },
  "rebrand": {
   "title": "Brand world",
-  "intro": "Infused with Vietnamese heritage, shaped by a modern approach, and told with a cultural touch that an American customer can feel at home in.",
+  "intro": "Every brand needs a world people can recognise, feel, and want to be part of. From positioning and identity to the details that shape its personality, this is how we built the world of CoBa's Daughter.",
   "moves": [
    {
-    "name": "The red ocean",
-    "case": "Body care sells more",
+    "name": "The Red Ocean",
+    "case": "A crowded category. An opportunity to rethink the experience.",
     "did": [
-     "Half the aisle sells sensation: sweet scents, bright tubs, a new drop every month.",
-     "The other half sells science: percentages, white bottles, no pleasure in the using.",
-     "Both ask her for more: more steps, more products, more time."
+     "Body care has no shortage of options. Brands compete through fragrance, ingredients, formulations, textures, aesthetics, and ever-expanding product ranges.",
+     "But instead of asking how to add more to an already crowded category, I looked at what we could simplify without compromising the experience.",
+     "The opportunity was to make everyday body care feel more intentional: fewer unnecessary steps, thoughtful formulations, and a sensorial experience worth returning to."
     ],
-    "result": "Nobody was offering her less, done beautifully.",
+    "result": "From more products to a more considered ritual.",
     "pics": [
      {
       "img": "assets/world/w1.webp",
@@ -390,14 +390,16 @@ window.C = {
     "wedge": "assets/world/w1.webp"
    },
    {
-    "name": "The unfair truth",
-    "case": "Low-maintenance luxury",
+    "name": "The Unfair Truth",
+    "case": "Low-Maintenance Luxury",
     "did": [
-     "Effortless. Wash, scrub, soothe: three steps that fit the shower she already takes.",
-     "Enjoyable. Coffee she can smell, a scrub that pours like frosting, a gel that cools on contact.",
-     "Effective. Robusta, shea and aloe leave skin soft, so pleasure is never the whole promise."
+     "We built the product experience around three things that should work together:",
+     "1. Effortless. Body-care essentials that fit naturally into an existing routine, without asking for an elaborate ritual.",
+     "2. Enjoyable. The aroma of Vietnamese Robusta, the rich texture of a coffee scrub, and the cooling feel of aloe gel.",
+     "3. Effective. Ingredient-led formulations featuring Vietnamese Robusta, shea butter, and aloe vera, designed to leave skin feeling soft and cared for.",
+     "The idea wasn't to make body care more complicated, since your skin does not ask for that much to be cared for."
     ],
-    "result": "The category makes her choose between easy, lovely and effective. Our brand is proving she can have all three.",
+    "result": "From another beauty step to a ritual worth keeping.",
     "pics": [
      {
       "img": "assets/world/m2a.webp",
@@ -415,14 +417,14 @@ window.C = {
     "wedge": "assets/world/w2.webp"
    },
    {
-    "name": "The blue ocean",
-    "case": "Made for the disciplined woman",
+    "name": "The Blue Ocean",
+    "case": "Made for the Disciplined Woman",
     "did": [
      "She holds high standards and has little time. A short ritual that works is worth more to her than a long one.",
      "We brought her to life with equestrians: early mornings, hard work, good leather, tired skin.",
      "Rider creators, equestrian print and a store page of their own."
     ],
-    "result": "A community with its own media, language and loyalty, reached through the life it already leads.",
+    "result": "A community with its own taste, language and loyalty, reached through the life it already leads.",
     "pics": [
      {
       "img": "assets/world/m3a.webp",
@@ -440,14 +442,15 @@ window.C = {
     "wedge": "assets/world/w3.webp"
    },
    {
-    "name": "The north star",
+    "name": "The North Star",
     "case": "The Aesop of Vietnam",
     "did": [
-     "Heritage is the foundation: Robusta, aloe, toile, the gesture of giving with both hands.",
-     "The approach is modern: apothecary restraint, short routines, plain words.",
-     "The telling is made for the US: a cultural touch she can feel without a lesson."
+     "We want to build a brand with the same level of intention and coherence as Aesop, but from a distinctly Vietnamese perspective.",
+     "Heritage is the foundation: the ingredients, the patterns, the gestures & traditions that we live in everyday. ",
+     "A modern approach shaped how that heritage was expressed: restrained aesthetics, thoughtful essentials, and straightforward communication.",
+     "I want to position our brand as a ritual that is refreshingly simple yet deeply effective, distinctly Vietnamese yet universally resonant."
     ],
-    "result": "One line to judge every pack, caption, casting and media choice against.",
+    "result": "The brand rooted in heritage, bringing the ritual that disciplined women keep, give and return to.",
     "pics": [
      {
       "img": "assets/world/m4a.webp",
@@ -465,7 +468,7 @@ window.C = {
     "wedge": "assets/world/w4.webp"
    },
    {
-    "name": "The signal",
+    "name": "The Signal",
     "case": "Toile, rattan, the rider, the apothecary bottle",
     "did": [
      "The toile. One botanical pattern runs from gift box to refill pouch to tablecloth.",
@@ -473,7 +476,7 @@ window.C = {
      "The equestrian. Horse, saddle and boots give the brand its posture.",
      "The apothecary. Amber jars, pump bottles and a plain label that belongs on any good shelf."
     ],
-    "result": "Cover the logo and you still know whose it is.",
+    "result": "From individual design choices to a cohesive set of brand codes.",
     "pics": [
      {
       "img": "assets/world/m5a.webp",
@@ -495,12 +498,13 @@ window.C = {
     "wedge": "assets/world/w5.webp"
    },
    {
-    "name": "The system",
-    "case": "One world, eight doors",
+    "name": "The System",
+    "case": "One brand. Every touchpoint connected.",
     "did": [
-     "She sees it: packaging, store, product pages, social and ads share one palette, one light, one label.",
-     "She hears it: email and press repeat the same line in the same voice.",
-     "She steps into it: a sound bath on the grass, then a table set with our toile, scrubs and soaps."
+     "A brand story only works when people can recognise it beyond a campaign or a single beautiful product shot.",
+     "I translated the brand direction into a connected experience across several touchpoints: packaging, storefront, product pages, social, CRM, press, paid media, and IRL activations.",
+     "Each channel had its own role, but shared the same visual codes, messaging principles, and brand personality.",
+     "From the first impression to the final purchase, the goal was to make every interaction feel like part of the same brand."
     ],
     "result": "Wherever she meets the brand first, she meets the same brand.",
     "pics": [
@@ -540,15 +544,17 @@ window.C = {
     "wedge": "assets/world/w6.webp"
    },
    {
-    "name": "The story into pillars",
-    "case": "Four seasons, one story",
+    "name": "The Story Into Pillars",
+    "case": "One brand story, told through different moments.",
     "did": [
-     "Q1, Year of the Horse: strength with roots.",
-     "Q2, Daughterhood: Mother’s Day, then two gatherings in the US.",
-     "Q3, Endless Summer: the ritual that refills.",
-     "Q4, Given With Both Hands: the gesture is the gift."
+     "A brand needs consistency, but consistency doesn't mean repeating the same message all year.",
+     "I built a quarterly storytelling framework that gave each season its own cultural and commercial angle:",
+     "Q1 — Year of the Horse: Drawing on the symbolism of strength, discipline, and heritage.",
+     "Q2 — Daughterhood: Bringing the brand's namesake and spirit of daughterhood into Mother's Day and community gatherings.",
+     "Q3 — Endless Summer: Connecting everyday body-care rituals with summer and the refill proposition.",
+     "Q4 — Given With Both Hands: Turning the Vietnamese gesture of giving into a seasonal gifting narrative."
     ],
-    "result": "Every launch has a place to live. People learn the story without being taught it.",
+    "result": "Not standalone campaigns, but a year-round brand narrative.",
     "pics": [
      {
       "img": "assets/world/m7a.webp",
@@ -570,14 +576,15 @@ window.C = {
     "wedge": "assets/world/w7.webp"
    },
    {
-    "name": "The Trojan horse",
-    "case": "Three things made to be kept",
+    "name": "The Trojan Horse",
+    "case": "Ritual that's worth keeping & giving after it was enjoyed.",
     "did": [
+     "We don't do normal bundle & packaging. We tell the story of them as part of the ritual our customers will love.",
      "The basket and tray. Once empty, it holds towels, keys or letters.",
      "The rattan valise. It arrives as a gift and goes out again as a bag.",
      "The toile. A box too good to bin keeps the pattern on her shelf."
     ],
-    "result": "The product runs out. The brand stays in the room.",
+    "result": "The brand experience doesn't have to end when the product runs out.",
     "pics": [
      {
       "img": "assets/world/m8a.webp",
