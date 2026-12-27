@@ -128,7 +128,7 @@ window.C = {
     "big": "+102%",
     "cut": "order value",
     "line": "average order value against 2025",
-    "how": "I named one hero gift set, built a price ladder and bundles around it, and moved the message from price to giving.",
+    "how": "*I shifted the focus from individual products to bundle gifting for Q4 peak season. One hero set, a clearer price ladder, and thoughtfully built bundles gave customers more reasons to spend more.*",
     "skills": "Pricing, portfolio, value proposition",
     "chart": {
      "type": "lines",
@@ -191,7 +191,7 @@ window.C = {
     "big": "+84%",
     "cut": "lifetime value",
     "line": "lifetime value per customer against 2025",
-    "how": "Bigger baskets came first. Then I added reasons to return: refills, subscriptions, rewards and a redesigned email journey.",
+    "how": "*After improving basket value, I focused on what brings customers back: a refill system, subscriptions, rewards, and a more intentional email journey. The goal was to build a relationship beyond the first checkout.*",
     "skills": "CRM, retention, offer design",
     "chart": {
      "type": "lines",
@@ -253,7 +253,7 @@ window.C = {
     "big": "+28%",
     "cut": "sales without ads",
     "line": "sales with no ad behind them, against 2025",
-    "how": "Search, email, direct visits and social now carry more of the brand, so growth leans less on ads.",
+    "how": "*More ways to be found, beyond paid media.\nI worked on strengthening the brand's organic touchpoints — from search and email to social and product listings — so more customers could discover and buy without relying on paid ads. That's the power of brand.*",
     "skills": "SEO, email, organic social, listings",
     "chart": {
      "type": "pairs",
@@ -273,8 +273,8 @@ window.C = {
     "big": "8.8%",
     "cut": "engagement rate",
     "line": "engagement rate in Q4, above the 4 to 6% target",
-    "how": "Owned, creator, press and Pinterest followed one message per season. Engagement passed the target range in the second half and stayed there.",
-    "skills": "Content strategy, community, creators",
+    "how": "*All marketing tactics are coming with growth hacking schemes, all in-house. Kudos to my team who always make impossible things happen.*",
+    "skills": "Content strategy, community, creators, PR",
     "chart": {
      "type": "bars",
      "title": "Engagement rate by quarter in 2026, with the target range",
@@ -300,7 +300,7 @@ window.C = {
     "big": "1.5×",
     "cut": "community",
     "line": "followers across owned accounts since January",
-    "how": "Daily posting from June, creators, and a referral programme ran as one calendar. 83% of the year’s new followers came in the second half.",
+    "how": "*From showing up occasionally to showing up consistently. I managed my team with social-first strategy to achieve consistent growth engine through daily showing-up from voice of brand & voice of community, altogether.*",
     "skills": "Community, creators, social strategy",
     "chart": {
      "type": "bars",
@@ -341,7 +341,7 @@ window.C = {
     "big": "98%",
     "cut": "positive mentions",
     "line": "of the brand mentions we read in 2026 were positive",
-    "how": "We read store reviews, event comments and social comments in one place, answer them, and feed what people praise back into the copy and the product range.",
+    "how": "*By listening, responding, and turning recurring praise into better messaging and product decisions, we made customer sentiment part of the brand-building process.*",
     "skills": "Reputation, social listening, customer insight",
     "chart": {
      "type": "share",
