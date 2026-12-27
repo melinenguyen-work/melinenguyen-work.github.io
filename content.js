@@ -1409,12 +1409,12 @@ window.C = {
  },
  "feed": {
   "title": "A feed you want *to stand in*",
-  "intro": "The brand’s real Instagram, refreshed every few hours. Open any post to see its pictures, its caption and what people said.",
+  "intro": "Come in, take a look around, and discover the world we've been building. We all know the importance of a strong social presence for a brand. And here, we've built something beyond just that, organically.",
   "handle": "cobasdaughter"
  },
  "press": {
   "title": "In good *company*",
-  "intro": "40 press placements in 2026, from morning TV to riding magazines. Drag to look around, click to read.",
+  "intro": "In 2026, we earned 40+ press placements in the US market, from national TV to equestrian publications — building brand credibility and introducing CoBa’s Daughter to audiences beyond our own words.",
   "items": [
    {
     "name": "TODAY",
@@ -1573,7 +1573,7 @@ window.C = {
   ]
  },
  "love": {
-  "title": "How people *feel about it*",
+  "title": "How people *feel about our brand*",
   "intro": "I treat reputation as a brand asset: we listen everywhere people talk, answer them, and send what we learn back into copy, product and creator briefs.",
   "score": 98,
   "scoreName": "Brand sentiment score",
@@ -1585,11 +1585,11 @@ window.C = {
     "stars": 5,
     "img": "assets/face/DdwerwiAgW3.webp",
     "url": "",
-    "cap": "Photo from a creator’s post"
+    "cap": ""
    },
    {
-    "text": "I love when the packaging is as pretty as the product",
-    "who": "Comment on this creator’s post",
+    "text": "I’ve worked with @cobasdaughter before, and I seriously cannot get over how beautiful their products are. ",
+    "who": "",
     "stars": 0,
     "img": "assets/face/De99PjMPTMd.webp",
     "url": "https://www.instagram.com/p/De99PjMPTMd/",
@@ -1601,21 +1601,21 @@ window.C = {
     "stars": 5,
     "img": "assets/face/DbO6r3BRjR1.webp",
     "url": "",
-    "cap": "Photo from a creator’s post"
+    "cap": ""
    },
    {
-    "text": "Oooooo I can smell it thru the screen 😍",
-    "who": "Comment on this creator’s post",
+    "text": "I can’t wait to experience this, might steal it from my mom 😂",
+    "who": "",
     "stars": 0,
     "img": "assets/face/DalUor5RXQR.webp",
     "url": "https://www.instagram.com/p/DalUor5RXQR/",
     "cap": ""
    },
    {
-    "text": "Low maintenance luxury is exactly the vibe",
-    "who": "Comment on this creator’s post",
+    "text": "So much history and detail!!! Love the gift set",
+    "who": "",
     "stars": 0,
-    "img": "assets/face/DV_QabMDT3N.webp",
+    "img": "assets/up/screenshot-2026-12-27-at-8-56--my5ww3wzmux.webp",
     "url": "https://www.instagram.com/p/DV_QabMDT3N/",
     "cap": ""
    },
@@ -1625,13 +1625,13 @@ window.C = {
     "stars": 5,
     "img": "assets/face/De-XAgMx-d3.webp",
     "url": "",
-    "cap": "Photo from a creator’s post"
+    "cap": ""
    },
    {
-    "text": "Need this. My skin will thank me 😂",
-    "who": "Comment on this creator’s post",
+    "text": "I love this so much!!! It’s the sweetest commercial I’ve ever seen 🤩🫶💫 I want these products asap!!! 🌱🤎",
+    "who": "",
     "stars": 0,
-    "img": "assets/face/DblwGGSSUy3.webp",
+    "img": "assets/up/screenshot-2026-12-27-at-8-58--my5wyy7x03o.webp",
     "url": "https://www.instagram.com/p/DblwGGSSUy3/",
     "cap": ""
    },
