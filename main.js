@@ -356,9 +356,14 @@ $('#open-cafe').onclick = e => {
 
 /* ---------- skills ---------- */
 const sk = $('#skill');
+const skHTML = s => `<div><h3>${md(s.h)}</h3><p>${md(s.p)}</p><p class="proof">${esc(s.proof)}</p>${s.link ? `<a class="btn small" href="${safe(s.link)}"${out(s.link)}>${esc(s.linkText || 'See the work')}</a>` : ''}</div><div><h4>How I do it</h4><ul class="how">${s.how.map(x => `<li>${md(x)}</li>`).join('')}</ul></div>`;
 tabs($('#sk-tabs'), C.skills.items, 'tab', sk, s => {
-  sk.innerHTML = `<div><h3>${md(s.h)}</h3><p>${md(s.p)}</p><p class="proof">${esc(s.proof)}</p>${s.link ? `<a class="btn small" href="${safe(s.link)}"${out(s.link)}>${esc(s.linkText || 'See the work')}</a>` : ''}</div><div><h4>How I do it</h4><ul class="how">${s.how.map(x => `<li>${md(x)}</li>`).join('')}</ul></div>`; $('.btn', sk)?.addEventListener('click', () => s.cap && $$('#wall-filter button').find(b => b.textContent === s.cap)?.click()); refade(sk);
+  sk.innerHTML = skHTML(s); $('.btn', sk)?.addEventListener('click', () => s.cap && $$('#wall-filter button').find(b => b.textContent === s.cap)?.click()); refade(sk);
 })(0);
+/* the card keeps the height of the longest tab, so switching never jumps; shorter tabs sit in the middle */
+const skFit = () => { const t = sk.cloneNode(false); t.removeAttribute('id'); Object.assign(t.style, { position: 'absolute', visibility: 'hidden', left: '-9999px', width: sk.offsetWidth + 'px', minHeight: '0' }); sk.parentNode.append(t);
+  const h = Math.max(...C.skills.items.map(s => (t.innerHTML = skHTML(s), t.offsetHeight))); t.remove(); sk.style.setProperty('--sk-h', h + 'px'); };
+document.fonts.ready.then(skFit); let skT; addEventListener('resize', () => { clearTimeout(skT); skT = setTimeout(skFit, 150); });
 
 /* ---------- archive ---------- */
 const box = $('#case'), boxIn = $('#case-in');

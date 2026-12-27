@@ -197,7 +197,7 @@ a:hover>.shot img,a:hover>.shot video,button:hover>.shot img{transform:scale(1.0
 .pills button{min-height:46px;padding:.5rem 1.5rem;border:1px solid #605e5e;border-radius:99px;font-size:.9rem;transition:background .3s,color .3s}
 .pills button:hover{border-color:#fff}
 .pills [aria-selected=true]{background:var(--soft);color:#000;border-color:var(--soft)}
-.skill{display:grid;grid-template-columns:1fr 1.15fr;gap:2.4rem 5rem;background:var(--char);border-radius:22px;padding:3.2rem;min-height:470px;align-content:start}
+.skill{display:grid;grid-template-columns:1fr 1.15fr;gap:2.4rem 5rem;background:var(--char);border-radius:22px;padding:3.2rem 4rem;min-height:var(--sk-h,0px);align-content:center;align-items:center}
 .skill .btn{margin-top:1.6rem}
 .skill h3{font-size:1.85rem;font-weight:200;margin-bottom:1rem}
 .skill h4{margin:0 0 .7rem;font-weight:300;font-size:.95rem;color:var(--mid)}
