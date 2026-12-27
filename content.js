@@ -1653,7 +1653,7 @@ window.C = {
    },
    {
     "text": "Ohhh love a refillable product",
-    "who": "Comment on this creator’s post",
+    "who": "",
     "stars": 0,
     "img": "assets/face/DaTR7eexfdi.webp",
     "url": "https://www.instagram.com/p/DaTR7eexfdi/",
@@ -1661,7 +1661,7 @@ window.C = {
    },
    {
     "text": "The rattan itself it’s already an incredible gift",
-    "who": "Comment on this creator’s post",
+    "who": "",
     "stars": 0,
     "img": "assets/face/DgqSmxUtPkw.webp",
     "url": "https://www.instagram.com/p/DgqSmxUtPkw/",
@@ -1673,7 +1673,7 @@ window.C = {
     "stars": 5,
     "img": "assets/face/DaV-GlDmLn6.webp",
     "url": "",
-    "cap": "Photo from a creator’s post"
+    "cap": ""
    }
   ]
  },
